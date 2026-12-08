@@ -1,6 +1,6 @@
 # Tesla Roadster 技术解剖
 
-[在线体验](https://lkm-ovo.github.io/tesla-roadster-anatomy/)
+[在线体验](https://lkm-ovo.github.io/tesla-roadster-anatomy/) · [下载离线版](https://github.com/lkm-ovo/tesla-roadster-anatomy/releases/latest)
 
 深色主题、中文标注的交互式技术解剖。打开页面即可使用，无需安装依赖。
 
